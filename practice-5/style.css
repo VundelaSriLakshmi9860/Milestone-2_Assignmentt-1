@@ -1,0 +1,32 @@
+
+/* Styling paragraphs */
+p {
+    font-size: 20px;
+    margin: 30px;
+}
+
+/* Styling the div */
+div {
+    height: 200px;
+    width: 200px;
+
+    background-image: url("https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=600");
+    background-size: cover;
+    background-position: center;
+
+    color: white;
+    font-size: 25px;
+    font-weight: bold;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    /* Positioning */
+    position: fixed;
+    right: 0px;
+    top: 200px;
+
+    /* Place div above other elements */
+    z-index: 10;
+}
