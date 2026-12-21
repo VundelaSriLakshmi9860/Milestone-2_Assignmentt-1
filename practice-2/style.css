@@ -1,0 +1,21 @@
+
+/* Q1: Centre heading and capitalize text */
+.heading {
+    text-align: center;
+    text-transform: uppercase;
+}
+
+/* Q2: Set font family for entire document */
+body {
+    font-family: "Times New Roman";
+}
+
+/* Q3: Outer div styling */
+#outer {
+    font-size: 25px;
+}
+
+/* Inner div styling */
+#inner {
+    font-size: 10px;
+}
