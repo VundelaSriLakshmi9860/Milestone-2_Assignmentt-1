@@ -1,0 +1,40 @@
+
+/* Common styling for div */
+.box {
+    height: 200px;
+    width: 200px;
+    background-color: blue;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+/* Q1: Viewport width less than 300px */
+@media (max-width: 299px) {
+    .box {
+        background-color: green;
+    }
+}
+
+/* Q2: Width between 300px and 400px */
+@media (min-width: 300px) and (max-width: 399px) {
+    .box {
+        background-color: pink;
+    }
+}
+
+/* Q3: Width between 400px and 600px */
+@media (min-width: 400px) and (max-width: 600px) {
+    .box {
+        background-color: red;
+    }
+}
+
+/* Q4: Width above 600px */
+@media (min-width: 601px) {
+    .box {
+        background-color: blue;
+    }
+}
