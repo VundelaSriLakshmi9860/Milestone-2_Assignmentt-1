@@ -1,0 +1,59 @@
+
+/* Remove default spacing */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Header */
+header {
+    background-color: black;
+    padding: 20px;
+}
+
+/* Navbar */
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-right: 30px;
+    font-size: 18px;
+}
+
+/* Q4: Content area height */
+.content {
+    height: 400px;
+    padding: 30px;
+}
+
+/* Q1 and Q2: Common div height, width and border */
+.content div {
+    height: 100px;
+    width: 100px;
+    border: 2px solid black;
+    display: inline-block;
+    margin-right: 20px;
+    text-align: center;
+    padding-top: 35px;
+}
+
+/* Q3: Different background colors with opacity 0.5 */
+#div1 {
+    background-color: rgba(255, 0, 0, 0.5);
+}
+
+#div2 {
+    background-color: rgba(0, 0, 255, 0.5);
+}
+
+#div3 {
+    background-color: rgba(0, 128, 0, 0.5);
+}
+
+/* Footer */
+footer {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
